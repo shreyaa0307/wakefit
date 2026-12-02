@@ -1,0 +1,29 @@
+year,warehouse,return_reason,count
+2025,WH-North,Changed mind,26
+2025,WH-North,Damaged in transit,12
+2025,WH-North,Size mismatch,14
+2025,WH-North,Too firm,15
+2025,WH-South,Changed mind,30
+2025,WH-South,Damaged in transit,16
+2025,WH-South,Size mismatch,17
+2025,WH-South,Too firm,21
+2025,WH-West,Changed mind,34
+2025,WH-West,Damaged in transit,13
+2025,WH-West,Size mismatch,10
+2025,WH-West,Too firm,16
+2026,WH-North,Changed mind,14
+2026,WH-North,Chemical smell,14
+2026,WH-North,Damaged in transit,2
+2026,WH-North,Sagging / lost firmness,33
+2026,WH-North,Size mismatch,7
+2026,WH-North,Too firm,9
+2026,WH-North,Too soft,13
+2026,WH-North,Uneven surface,10
+2026,WH-South,Changed mind,14
+2026,WH-South,Damaged in transit,6
+2026,WH-South,Size mismatch,7
+2026,WH-South,Too firm,7
+2026,WH-West,Changed mind,9
+2026,WH-West,Damaged in transit,4
+2026,WH-West,Size mismatch,10
+2026,WH-West,Too firm,5

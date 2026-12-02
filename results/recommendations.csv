@@ -1,0 +1,5 @@
+Rank,Owner,Action,Impact / Effort,Expected effect,KPI
+1,Pricing / Category,Test targeted Queen discount against current offer,High / Low–medium,Recover conversion while preserving margin,"Net contribution/session, placed/session, retained units"
+2,Quality / Operations,"Quarantine and inspect suspect North lots; trace defects, replace affected units",High / Medium,~76 fewer excess returns at current volume if North reaches old rate,North defect return rate; 30-day return rate; rating
+3,Growth / Marketing,Restore spend in controlled geo/audience cells after quality/price checks,High / Medium,"Forward bridge implies ~982 traffic-related units at baseline downstream rates, not a forecast","Incremental retained orders, CAC, contribution after ads"
+4,Category / Product,Clarify P101 vs P105 positioning and test landing-page recommendations,Medium / Medium,Reduce avoidable substitution; grow total category margin,"Category units, contribution, product mix"

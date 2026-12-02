@@ -1,0 +1,40 @@
+file,column,dtype,nulls,unique,min,max
+orders,order_id,object,0,53673,ORD500001,ORD553673
+orders,order_date,object,0,964,01-01-2025,31-10-2026
+orders,customer_id,object,0,28705,C100000,C137999
+orders,product_id,object,0,10,P101,p105
+orders,size,object,0,5,Double,Standard
+orders,quantity,int64,0,4,-1,4
+orders,list_price,float64,0,18,1499.0,21999.0
+orders,discount_pct,float64,0,25,0.03,0.27
+orders,selling_price,float64,61,324,1139.0,20679.0
+orders,city,object,0,17,Ahmedabad,bengaluru 
+orders,region,object,0,3,North,West
+orders,channel,object,0,4,App,Website
+orders,warehouse,object,0,3,WH-North,WH-West
+orders,delivery_days,float64,1632,8,1.0,8.0
+orders,order_status,object,0,3,Cancelled,Returned
+orders,return_reason,object,51942,8,Changed mind,Uneven surface
+products,product_id,object,0,5,P101,P105
+products,product_name,object,0,5,CloudRest Hybrid Mattress,Sheesham Wood Bed Frame
+products,category,object,0,3,Furniture,Pillow
+products,launch_date,object,0,4,2023-06-15,2026-06-01
+products,base_list_price_queen,int64,0,5,1499,21999
+reviews,review_id,object,0,11485,REV900001,REV911867
+reviews,order_id,object,0,11485,ORD500001,ORD552698
+reviews,product_id,object,0,5,P101,P105
+reviews,review_date,object,0,660,2025-01-09,2026-10-31
+reviews,rating,int64,0,5,1,5
+reviews,review_text,object,0,17,Average comfort,"Very comfortable, sleeping better"
+web_traffic_marketing,month,object,0,22,2025-01,2026-10
+web_traffic_marketing,product_id,object,0,5,P101,P105
+web_traffic_marketing,sessions,int64,0,92,8944,45692
+web_traffic_marketing,product_page_views,int64,0,93,5344,28511
+web_traffic_marketing,add_to_cart,int64,0,90,421,4023
+web_traffic_marketing,ad_spend_inr,int64,0,90,362000,3244000
+competitor_prices,month,object,0,22,2025-01,2026-10
+competitor_prices,brand,object,0,2,DreamNest,SleepCo
+competitor_prices,product_name,object,0,2,DreamNest Firm Ortho,SleepCo Ortho Plus
+competitor_prices,list_price_queen,int64,0,2,11499,13499
+competitor_prices,avg_selling_price_queen,float64,0,4,9889.0,11879.0
+competitor_prices,avg_rating,float64,0,3,4.2,4.4
